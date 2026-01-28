@@ -1,0 +1,11 @@
+{
+    "buildVersion":"213",
+    "gdGameId": "544cf55c6ad44a3299099e813f7f5a9d",
+    "bannerReloadTime": 45000,
+    "bannerReloadTimeOnError" : 15000,
+    "autoPreloadBanner": true,
+    "autoPreroll":true,
+    "gd": {
+        "bannerIds":["banner-portrait", "banner-landscape-1","banner-landscape-2"]
+    }
+}
